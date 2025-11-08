@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+pypdf
+python-dotenv
+python-multipart
+pydantic
+# Optional providers. Install as needed for your selected LLM
+langchain-openai
+langchain-anthropic
+langchain-google-genai
